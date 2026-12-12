@@ -1,0 +1,14 @@
+.build/
+build/
+*.xcodeproj/xcuserdata/
+.DS_Store
+
+.swiftpm/
+dist/
+xcuserdata/
+__pycache__/
+.env*
+*.p12
+*.mobileprovision
+*.ipa
+*.dmg
